@@ -1,0 +1,7 @@
+{
+  "name": "scorepadel",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
